@@ -1,0 +1,8 @@
+node_modules/
+public/dist/
+data/*.json
+data/receipts/*
+!data/receipts/.gitkeep
+!data/.gitkeep
+.env
+.DS_Store
